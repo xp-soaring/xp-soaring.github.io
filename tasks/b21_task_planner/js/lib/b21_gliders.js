@@ -910,16 +910,18 @@ var B21_GLIDERS_DATA = {
             "KEY": "ASK21",
             "TITLE": "ASK21 (f7 Simulations)",
             "TITLE_STRS": ["ask21", "ask-21", "k21"],
-            "NB21_ACFG": [ '0D80744D55C63B52D3858C4B', // 1.0
-                        'CFBF0C2E620475F9DA335EDB', // 1.0 aero
-                        '4752A186F3309FCDA2C89F70', // 1.05
-                        '1DD715876D3E401A6CF62849',  // 1.05 aero
-                        'F3AAD1FD4395E298FD9AC5AE' // 1.3.0
+            "NB21_ACFG": [ '0D80744D55C63B52D3858C4B', // V1 1.0
+                        'CFBF0C2E620475F9DA335EDB',    // V2 1.0 aero
+                        '4752A186F3309FCDA2C89F70',    // V3 1.05
+                        '1DD715876D3E401A6CF62849',    // V4 1.05 aero
+                        'F3AAD1FD4395E298FD9AC5AE',    // V5 1.3.0
+                        '6CFEC1E3BD62476273E1E7B0'     // V6 1.5.0
             ],
-            "NB21_FMCG": [ 'CD2F043264848184C4B6D089', // 1.0 base & aero
-                        '83B3D349102683CAAF23034A', // 1.05 base & aero
-                        '548E2BA6550F987325F6D92D', // 1.2.0
-                        '13D7A87B12889FDFE376F49E' // 1.3.0
+            "NB21_FMCG": [ 'CD2F043264848184C4B6D089', // V1 1.0 base & aero
+                        '83B3D349102683CAAF23034A',    // V2 1.05 base & aero
+                        '548E2BA6550F987325F6D92D',    // V3 1.2.0
+                        '13D7A87B12889FDFE376F49E',    // V4 1.3.0
+                        '8FDDDAF3D9F69E40D13BDE3C'     // V5 1.5.0'
             ],
             "MAX_WEIGHT_KG": 600,
             "VNE_TAS_KPH": 292,

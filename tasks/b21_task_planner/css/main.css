@@ -795,7 +795,21 @@ th {
 }
 
 #weather_info h4 {
-    margin-bottom: 4px;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5em;
+    margin-bottom: 1em;
+    margin-left: 1em;
+    margin-right: 1em;
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    background-color: lightblue;
+}
+
+#weather_info .preset_name {
+    background-color: lightblue;
+    padding-left: 0.4em;
+    padding-right: 0.2em;
 }
 
 #weather_info table {
